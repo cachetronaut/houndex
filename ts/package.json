@@ -1,6 +1,6 @@
 {
   "name": "houndex",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "A storage-decoupled, last-mile RAG framework: typed output envelopes, tenant-aware evidence stores, citation verification, and pluggable storage adapters.",
   "keywords": [
     "rag",
